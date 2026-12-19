@@ -4,4 +4,4 @@ version = "0.0.1"
 schema_version = 1
 authors = ["Daniel Solace"]
 description = "A vintage focused theme based in Green"
-repository = "https://github.com/firstskylord/my-zed-theme"
+repository = "https://github.com/firstskylord/nova-zed-theme"
