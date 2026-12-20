@@ -1,2 +1,3 @@
-# my-zed-theme
-A "Vintage" Theme for the Zed based in Green
+# Nova Theme for Zed Editor
+
+A "Vintage" Theme Family for the Zed Editor
